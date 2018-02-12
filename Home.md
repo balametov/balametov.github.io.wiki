@@ -2,4 +2,4 @@
 ## 1. список
 ## 2. список
 ## 3. список
-[текст](balametov.github.io)
+[текст](https://balametov.github.io/)
